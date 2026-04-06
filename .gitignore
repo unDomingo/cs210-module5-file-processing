@@ -1,0 +1,16 @@
+# Compiled files
+main
+module5
+*.out
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Debug files
+*.dSYM
+
+# Output files
+CelsiusTemperature.txt
